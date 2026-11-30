@@ -1,5 +1,29 @@
 [
 {
+"ticker": "FWONK",
+"senator": "John W Hickenlooper",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-09",
+"disclosure_date": "2026-11-29",
+"amount": "$100,001 - $250,000"
+},
+{
+"ticker": "SIRI",
+"senator": "John W Hickenlooper",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-04",
+"disclosure_date": "2026-11-29",
+"amount": "$50,001 - $100,000"
+},
+{
+"ticker": "SIRI",
+"senator": "John W Hickenlooper",
+"type": "Sale (Full)",
+"transaction_date": "2026-10-29",
+"disclosure_date": "2026-11-29",
+"amount": "$100,001 - $250,000"
+},
+{
 "ticker": "NVDA",
 "senator": "Rand Paul",
 "type": "Purchase",
