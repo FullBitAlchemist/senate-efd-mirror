@@ -1,5 +1,13 @@
 [
 {
+"ticker": "WFC",
+"senator": "A. Mitchell McConnell, Jr.",
+"type": "Purchase",
+"transaction_date": "2026-12-01",
+"disclosure_date": "2026-12-15",
+"amount": "$15,001 - $50,000"
+},
+{
 "ticker": "AAPL",
 "senator": "Thomas H Tuberville",
 "type": "Sale (Partial)",
