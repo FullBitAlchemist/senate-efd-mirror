@@ -126,37 +126,5 @@
 "transaction_date": "2026-10-21",
 "disclosure_date": "2026-11-17",
 "amount": "$1,001 - $15,000"
-},
-{
-"ticker": "ZTS",
-"senator": "Shelley M Capito",
-"type": "Sale (Full)",
-"transaction_date": "2026-10-21",
-"disclosure_date": "2026-11-04",
-"amount": "$1,001 - $15,000"
-},
-{
-"ticker": "MSFT",
-"senator": "Shelley M Capito",
-"type": "Sale (Partial)",
-"transaction_date": "2026-10-21",
-"disclosure_date": "2026-11-04",
-"amount": "$1,001 - $15,000"
-},
-{
-"ticker": "META",
-"senator": "Shelley M Capito",
-"type": "Sale (Partial)",
-"transaction_date": "2026-10-21",
-"disclosure_date": "2026-11-04",
-"amount": "$1,001 - $15,000"
-},
-{
-"ticker": "AAPL",
-"senator": "Shelley M Capito",
-"type": "Sale (Partial)",
-"transaction_date": "2026-10-21",
-"disclosure_date": "2026-11-04",
-"amount": "$1,001 - $15,000"
 }
 ]
