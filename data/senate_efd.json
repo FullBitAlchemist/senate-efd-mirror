@@ -1,6 +1,390 @@
 [
 {
 "ticker": "WFC",
+"senator": "John Boozman",
+"type": "Sale (Full)",
+"transaction_date": "2026-11-27",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "ETN",
+"senator": "John Boozman",
+"type": "Sale (Full)",
+"transaction_date": "2026-11-27",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "DVN",
+"senator": "John Boozman",
+"type": "Sale (Full)",
+"transaction_date": "2026-11-27",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "MSI",
+"senator": "John Boozman",
+"type": "Sale (Full)",
+"transaction_date": "2026-11-19",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "VEA",
+"senator": "John Boozman",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "SPYM",
+"senator": "John Boozman",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "IVV",
+"senator": "John Boozman",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "DALCX",
+"senator": "John Boozman",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "MSFT",
+"senator": "John Boozman",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "MDY",
+"senator": "John Boozman",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "EFA",
+"senator": "John Boozman",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "IWM",
+"senator": "John Boozman",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "AAPL",
+"senator": "John Boozman",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "IVV",
+"senator": "John Boozman",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-06",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "COST",
+"senator": "John Boozman",
+"type": "Sale (Full)",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "ABBV",
+"senator": "John Boozman",
+"type": "Sale (Partial)",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "MA",
+"senator": "John Boozman",
+"type": "Sale (Full)",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "ECL",
+"senator": "John Boozman",
+"type": "Sale (Full)",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "SPYM",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-27",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "NVDA",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-19",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "TPYP",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "CMBS",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "RNWGX",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "GIGB",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "JMBS",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "GEM",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "HYBB",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "CVS",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-06",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "SYY",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-06",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "COF",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "GNRC",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "BABA",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "GOOGL",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "SPYM",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-27",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "NVDA",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-19",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "TPYP",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "CMBS",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "RNWGX",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "GIGB",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "JMBS",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "GEM",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "HYBB",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-10",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "CVS",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-06",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "SYY",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-06",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "COF",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "GNRC",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "BABA",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "GOOGL",
+"senator": "John Boozman",
+"type": "Purchase",
+"transaction_date": "2026-11-05",
+"disclosure_date": "2026-12-22",
+"amount": "$1,001 - $15,000"
+},
+{
+"ticker": "WFC",
 "senator": "A. Mitchell McConnell, Jr.",
 "type": "Purchase",
 "transaction_date": "2026-12-01",
